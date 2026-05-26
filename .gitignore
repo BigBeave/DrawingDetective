@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+dist/
+__pycache__/
+*.pyc
+
+# PyInstaller
+*.spec
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
